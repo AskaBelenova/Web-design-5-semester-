@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Запись на занятие — На своей волне</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+        crossorigin="anonymous">
+
+  <style>
+    :root {
+      --brand-color: #0E7C7B;
+      --brand-color-dark: #0A6666;
+      --meeting-bg: #A8CFC9;
+    }
+    [hidden] {
+      display: none !important;
+    }
+    .meeting-note {
+      display: block;
+      background-color: var(--meeting-bg);
+      border-radius: 8px;
+      padding: 12px 24px;
+      width: fit-content;
+      max-width: 100%;
+      font-size: 24px;
+      font-weight: 700;
+    }
+    body {
+      font-family: "Inter", Arial, sans-serif;
+    }
+    .button-brand {
+      background-color: var(--brand-color);
+      color: #fff;
+    }
+    .button-brand:hover,
+    .button-brand:focus {
+      background-color: var(--brand-color-dark);
+      color: #fff;
+    }
+
+    .navbar .nav-link {
+      font-size: 1.125rem;
+    }
+    .quantity-counter {
+      padding: 4px 8px;
+    }
+    .form-check-input:checked {
+      background-color: var(--brand-color);
+      border-color: var(--brand-color);
+    }
+    .page-footer {
+      border-top: 1px solid var(--brand-color);
+      font-size: 18px;
+    }
+    .page-footer a {
+      text-decoration: none;
+    }
+    .page-header-border {
+      border-bottom: 1px solid var(--brand-color);
+    }
+  </style>
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+  <header class="page-header-border bg-white">
+    <nav class="navbar navbar-expand-lg container py-4" aria-label="Основная навигация">
+
+      <a class="navbar-brand d-flex align-items-center gap-3 fw-bold" href="index.html">
+        <img src="img/logo.png" alt="Логотип: серфер на доске" width="73" height="73"
+             class="rounded-circle flex-shrink-0">
+        <span class="fs-4">На своей волне</span>
+      </a>
+
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false" aria-label="Показать меню">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-lg-auto mb-2 mb-lg-0 align-items-lg-center">
+          <li class="nav-item me-lg-4">
+            <a class="nav-link text-dark" href="index.html">Главная</a>
+          </li>
+          <li class="nav-item me-lg-4">
+            <a class="nav-link text-dark" href="catalog.html">Занятия</a>
+          </li>
+          <li class="nav-item me-lg-4">
+            <a class="nav-link text-dark" href="catalog.html#schedule">Расписание</a>
+          </li>
+          <li class="nav-item me-lg-4">
+            <a class="nav-link text-dark" href="instructors.html">Инструкторы</a>
+          </li>
+          <li class="nav-item">
+            <a class="btn button-brand btn-lg ms-lg-2" href="booking.html">Записаться</a>
+          </li>
+        </ul>
+      </div>
+
+    </nav>
+  </header>
+  <main class="flex-grow-1">
+      <section class="py-5" id="booking-screen">
+      <div class="container">
+
+        <h1 class="text-center fw-bold mb-4 mb-lg-5">Запись на занятие</h1>
+
+        <form id="booking-form" class="row g-4 g-xl-5 justify-content-center" novalidate>
+          <div class="col-12 col-xl-6">
+
+            <div class="row g-3 align-items-center">
+              <label class="col-sm-4 col-form-label" for="name">Имя:</label>
+              <div class="col-sm-8">
+                <input class="form-control" type="text"
+                       id="name" name="name" placeholder="Иван" required>
+              </div>
+            </div>
+
+            <div class="row g-3 align-items-center mt-1">
+              <label class="col-sm-4 col-form-label" for="phone">Телефон:</label>
+              <div class="col-sm-8">
+                <input class="form-control" type="tel"
+                       id="phone" name="phone" placeholder="+7 (___) ___-__-__" required>
+              </div>
+            </div>
+
+            <div class="row g-3 align-items-center mt-1">
+              <label class="col-sm-4 col-form-label" for="email">E-mail:</label>
+              <div class="col-sm-8">
+                <input class="form-control" type="email"
+                       id="email" name="email" placeholder="ivan@qwerty.com" required>
+              </div>
+            </div>
+
+            <div class="row g-3 align-items-center mt-1">
+              <label class="col-sm-4 col-form-label" for="when">Дата и время:</label>
+              <div class="col-sm-8">
+                <input class="form-control" type="text"
+                       id="when" name="when" value="24.09.2026 10:00" readonly>
+              </div>
+            </div>
+
+            <div class="row g-3 align-items-center mt-1">
+              <span class="col-sm-4 col-form-label">Количество:</span>
+              <div class="col-sm-8">
+              <div class="d-flex align-items-center justify-content-center gap-3 quantity-counter">
+                  <button class="btn button-brand btn-sm rounded-circle" type="button"
+                          id="minus" aria-label="Уменьшить количество">&minus;</button>
+                  <output id="qty" class="fw-bold px-2" aria-live="polite">1</output>
+                  <button class="btn button-brand btn-sm rounded-circle" type="button"
+                          id="plus" aria-label="Увеличить количество">+</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="row g-3 mt-1">
+              <label class="col-sm-4 col-form-label" for="comment">Комментарий:</label>
+              <div class="col-sm-8">
+                <textarea class="form-control" id="comment"
+                          name="comment" rows="4"></textarea>
+              </div>
+            </div>
+
+            <div class="form-check mt-4 ms-sm-4">
+              <input class="form-check-input" type="checkbox" id="agree" required>
+              <label class="form-check-label" for="agree">
+                Согласен с обработкой персональных данных
+              </label>
+            </div>
+
+          </div>
+          <div class="col-12 col-md-8 col-xl-5 col-xxl-4">
+            <aside class="border rounded-3 p-3 p-lg-4 h-100">
+              <h2 class="fs-4 fw-bold mb-3">Ваше занятие:</h2>
+
+              <img src="img/course-surf.jpg" alt="Сёрфингист на небольшой волне"
+                   class="rounded-3 w-100 object-fit-cover mb-3" style="aspect-ratio: 4 / 3;">
+
+              <p class="fs-5 fw-semibold text-center mb-1" id="course-name">Сёрфинг для начинающих</p>
+              <p class="text-center text-body-secondary mb-3">
+                24 сен / 10:00 / <span id="seats">1</span> <span id="seats-word">место</span>
+              </p>
+
+              <p class="fs-5 fw-bold">
+                Итого: <span id="total" class="ms-2">3 500&nbsp;₽</span>
+              </p>
+
+              <div class="text-center mt-4">
+                <button class="btn button-brand px-4" type="submit" form="booking-form">
+                  Подтвердить
+                </button>
+              </div>
+            </aside>
+          </div>
+
+        </form>
+      </div>
+    </section>
+    <section class="py-5" id="confirmation-screen" hidden>
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-10 col-xxl-8 text-center">
+
+            <img src="img/hero-sunset.jpg" alt="Серферы с досками на закате"
+                 class="img-fluid rounded-3 w-100 object-fit-cover mb-4 mb-lg-5"
+                 style="aspect-ratio: 21 / 9;">
+
+            <h2 class="fw-bold mb-3">Запись забронирована!</h2>
+            <p class="fs-5 text-body-secondary mb-4 mb-lg-5">
+              <span id="guest-name"></span>Мы свяжемся с вами в течение 30 минут, чтобы подтвердить запись.
+            </p>
+
+            <div class="d-flex flex-column flex-sm-row justify-content-center gap-3 gap-sm-5 mb-5">
+              <button class="btn button-brand px-4 py-2" type="button" id="add-to-calendar">
+                Добавить в календарь
+              </button>
+              <a class="btn button-brand px-4 py-2" href="catalog.html">Вернуться к занятиям</a>
+            </div>
+
+            <p class="meeting-note mx-auto mb-0">Встречаемся на пляже за 15 минут до занятия</p>
+
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="page-footer py-4 text-body-secondary">
+    <div class="container d-flex flex-wrap align-items-center justify-content-between gap-2">
+      <p class="mb-0">© На своей волне, 2026</p>
+
+      <a href="instructors.html" class="fw-bold text-body text-decoration-none fs-5">Наши инструкторы</a>
+
+      <address class="mb-0 d-flex flex-wrap gap-3">
+        <a href="tel:+798067698708" class="text-body-secondary">Контакты</a>
+        <a href="https://vk.com" class="text-body-secondary">Соцсети</a>
+        <a href="#" class="text-body-secondary">Адрес на пляже</a>
+      </address>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+          crossorigin="anonymous"></script>
+
+  <script src="js/booking.js"></script>
+
+</body>
+</html>

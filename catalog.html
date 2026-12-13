@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Каталог занятий — На своей волне</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__layout">
+
+      <a href="index.html" class="header__logo" aria-label="На своей волне — на главную">
+        <img class="header__logo-img" src="img/logo.png" alt="Логотип: серфер на доске">
+        <span class="header__logo-text">На своей волне-Каталог</span>
+      </a>
+
+      <div class="header__actions">
+        <nav class="nav" aria-label="Основная навигация">
+          <ul class="nav__list">
+            <li><a href="index.html" class="nav__link">Главная</a></li>
+            <li><a href="catalog.html" class="nav__link nav__link--current" aria-current="page">Занятия</a></li>
+            <li><a href="catalog.html#schedule" class="nav__link">Расписание</a></li>
+            <li><a href="instructors.html" class="nav__link">Инструкторы</a></li>
+          </ul>
+        </nav>
+
+        <a href="booking.html" class="btn btn--accent header__cta">Записаться</a>
+      </div>
+
+    </div>
+  </header>
+
+  <main>
+
+    <section class="section">
+      <div class="container">
+        <h1 class="catalog__title">Каталог занятий</h1>
+
+        <ul class="cards">
+          <li class="card">
+            <a class="card__media" href="course.html">
+              <img class="card__img" src="img/course-surf.jpg" alt="Сёрфингист на небольшой волне">
+            </a>
+            <div class="card__body">
+              <h2 class="card__title">Сёрфинг для начинающих</h2>
+              <p class="card__info">25 сен / 6:30 / новички</p>
+              <p class="card__price">2 800 ₽</p>
+            </div>
+            <a class="btn btn--accent card__btn" href="course.html">Выбрать</a>
+          </li>
+
+          <li class="card">
+            <a class="card__media" href="course.html">
+              <img class="card__img" src="img/course-sop.jpg" alt="Девушка катается на сапборде">
+            </a>
+            <div class="card__body">
+              <h2 class="card__title">Сап-борд на рассвете</h2>
+              <p class="card__info">25 сен / 6:30 / опытные участники</p>
+              <p class="card__price">2 800 ₽</p>
+            </div>
+            <a class="btn btn--accent card__btn" href="course.html">Выбрать</a>
+          </li>
+
+          <li class="card">
+            <a class="card__media" href="course.html">
+              <img class="card__img" src="img/adv-groups.jpg" alt="Детская группа на сапбордах">
+            </a>
+            <div class="card__body">
+              <h2 class="card__title">Детская группа 8–12 лет</h2>
+              <p class="card__info">28 сен / 11:00 / дети</p>
+              <p class="card__price">2 500 ₽</p>
+            </div>
+            <a class="btn btn--accent card__btn" href="course.html">Выбрать</a>
+          </li>
+
+          <li class="card">
+            <a class="card__media" href="course.html">
+              <img class="card__img" src="img/course-wind.jpg" alt="Виндсёрфингист на парусе">
+            </a>
+            <div class="card__body">
+              <h2 class="card__title">Виндсёрфинг-интенсив</h2>
+              <p class="card__info">25 сен / 9:30 / опытные участники</p>
+              <p class="card__price">4 800 ₽</p>
+            </div>
+            <a class="btn btn--accent card__btn" href="course.html">Выбрать</a>
+          </li>
+
+          <li class="card">
+            <a class="card__media" href="course.html">
+              <img class="card__img" src="img/adv-shore.jpg" alt="Занятие на сапе у берега">
+            </a>
+            <div class="card__body">
+              <h2 class="card__title">SUP-йога на воде</h2>
+              <p class="card__info">29 сен / 8:00 / любой уровень</p>
+              <p class="card__price">3 200 ₽</p>
+            </div>
+            <a class="btn btn--accent card__btn" href="course.html">Выбрать</a>
+          </li>
+
+          <li class="card">
+            <a class="card__media" href="course.html">
+              <img class="card__img" src="img/hero-sunset.jpg" alt="Серфер с доской выходит в океан на закате">
+            </a>
+            <div class="card__body">
+              <h2 class="card__title">Первый выход в океан</h2>
+              <p class="card__info">30 сен / 9:00 / новички</p>
+              <p class="card__price">4 500 ₽</p>
+            </div>
+            <a class="btn btn--accent card__btn" href="course.html">Выбрать</a>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section schedule" id="schedule">
+      <div class="container">
+        <h2 class="section__title">Расписание:</h2>
+
+        <ul class="schedule__list">
+          <li class="schedule__row">
+            <h3 class="schedule__day">Понедельник</h3>
+            <ul class="schedule__times">
+              <li class="schedule__time">6:00–7:00</li>
+              <li class="schedule__time">10:00–11:00</li>
+            </ul>
+            <ul class="schedule__lessons">
+              <li>Сап-борд на рассвете</li>
+              <li>SUP-йога на воде</li>
+            </ul>
+          </li>
+
+          <li class="schedule__row">
+            <h3 class="schedule__day">Вторник</h3>
+            <ul class="schedule__times">
+              <li class="schedule__time">6:00–7:00</li>
+              <li class="schedule__time">12:00–13:00</li>
+            </ul>
+            <ul class="schedule__lessons">
+              <li>Сёрфинг для начинающих</li>
+              <li>Детская группа 8–12 лет</li>
+            </ul>
+          </li>
+
+          <li class="schedule__row">
+            <h3 class="schedule__day">Среда</h3>
+            <ul class="schedule__times">
+              <li class="schedule__time">6:00–7:00</li>
+              <li class="schedule__time">10:00–12:00</li>
+            </ul>
+            <ul class="schedule__lessons">
+              <li>Сап-борд на рассвете</li>
+              <li>Виндсёрфинг-интенсив</li>
+            </ul>
+          </li>
+
+          <li class="schedule__row">
+            <h3 class="schedule__day">Четверг</h3>
+            <ul class="schedule__times">
+              <li class="schedule__time">6:00–7:00</li>
+              <li class="schedule__time">12:00–13:00</li>
+            </ul>
+            <ul class="schedule__lessons">
+              <li>Первый выход в океан</li>
+              <li>Детская группа 8–12 лет</li>
+            </ul>
+          </li>
+
+          <li class="schedule__row">
+            <h3 class="schedule__day">Пятница</h3>
+            <ul class="schedule__times">
+              <li class="schedule__time">6:00–7:00</li>
+              <li class="schedule__time">10:00–12:00</li>
+            </ul>
+            <ul class="schedule__lessons">
+              <li>Сап-борд на рассвете</li>
+              <li>Виндсёрфинг-интенсив</li>
+            </ul>
+          </li>
+
+          <li class="schedule__row">
+            <h3 class="schedule__day">Суббота</h3>
+            <ul class="schedule__times">
+              <li class="schedule__time">6:00–7:00</li>
+              <li class="schedule__time">10:00–11:00</li>
+            </ul>
+            <ul class="schedule__lessons">
+              <li>Сап-борд на рассвете</li>
+              <li>SUP-йога на воде</li>
+            </ul>
+          </li>
+
+          <li class="schedule__row">
+            <h3 class="schedule__day">Воскресенье</h3>
+            <ul class="schedule__times">
+              <li class="schedule__time">6:00–7:00</li>
+              <li class="schedule__time">12:00–13:00</li>
+            </ul>
+            <ul class="schedule__lessons">
+              <li>Сёрфинг для начинающих</li>
+              <li>Детская группа 8–12 лет</li>
+            </ul>
+          </li>
+        </ul>
+
+        <div class="section__footer">
+          <a href="schedule.html" class="btn btn--accent">Выбрать дату в календаре</a>
+        </div>
+
+        <p class="meeting">Встречаемся на пляже за 15 минут до занятия</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__layout">
+      <p class="footer__copy">© На своей волне, 2026</p>
+      <a href="instructors.html" class="footer__link footer__center">Наши инструкторы</a>
+
+      <address class="footer__contacts">
+        <a href="tel:+798067698708" class="footer__link">Контакты</a>
+        <a href="https://vk.com" class="footer__link">Соцсети</a>
+        <a href="#" class="footer__link">Адрес на пляже</a>
+      </address>
+    </div>
+  </footer>
+
+</body>
+</html>

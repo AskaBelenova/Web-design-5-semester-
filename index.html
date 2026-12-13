@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>На своей волне</title>
+
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header__layout">
+
+      <a href="index.html" class="header__logo" aria-label="На своей волне — на главную">
+        <img class="header__logo-img" src="img/logo.png" alt="Логотип: серфер на доске">
+        <span class="header__logo-text">На своей волне</span>
+      </a>
+
+      <div class="header__actions">
+        <nav class="nav" aria-label="Основная навигация">
+          <ul class="nav__list">
+            <li><a href="index.html" class="nav__link nav__link--current" aria-current="page">Главная</a></li>
+            <li><a href="catalog.html" class="nav__link">Занятия</a></li>
+            <li><a href="schedule.html" class="nav__link">Расписание</a></li>
+            <li><a href="instructors.html" class="nav__link">Инструкторы</a></li>
+          </ul>
+        </nav>
+
+        <a href="booking.html" class="btn btn--accent header__cta">Записаться</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container hero__layout">
+        <div class="hero__content">
+          <h1 class="hero__title">Научитесь ловить волну</h1>
+          <p class="hero__subtitle">Уроки сёрфинга, сапа и виндсёрфинга у океана</p>
+          <a href="catalog.html" class="btn btn--accent">Выбрать занятие</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="advantages">
+      <div class="container">
+        <h2 class="section__title">Преимущества</h2>
+
+        <ul class="advantages__list">
+          <li class="adv-card">
+            <img class="adv-card__img" src="img/adv-instructors.jpg"
+                 alt="Инструктор объясняет технику на воде">
+            <p class="adv-card__text">Сертифицированные инструкторы</p>
+          </li>
+          <li class="adv-card">
+            <img class="adv-card__img" src="img/adv-groups.jpg"
+                 alt="Небольшая группа занимается на сапах">
+            <p class="adv-card__text">Группы до 6 человек</p>
+          </li>
+          <li class="adv-card">
+            <img class="adv-card__img" src="img/adv-equipment.jpg"
+                 alt="Доска для сёрфинга и весло на берегу">
+            <p class="adv-card__text">Всё снаряжение включено</p>
+          </li>
+          <li class="adv-card">
+            <img class="adv-card__img" src="img/adv-shore.jpg"
+                 alt="Занятие проходит у самого берега">
+            <p class="adv-card__text">Занятия у самого берега</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="courses">
+      <div class="container">
+        <h2 class="section__title">Популярные занятия</h2>
+
+        <ul class="courses__list">
+          <li class="course-card">
+            <div class="course-card__media">
+              <span class="course-card__tag">Новички</span>
+              <img class="course-card__img" src="img/course-surf.jpg"
+                   alt="Сёрфингист на небольшой волне">
+            </div>
+            <div class="course-card__body">
+              <h3 class="course-card__title">Сёрфинг для начинающих</h3>
+              <p class="course-card__info">25 сен / 6:30 / новички</p>
+              <p class="course-card__price">2 800 ₽</p>
+            </div>
+            <a href="course.html" class="btn btn--accent course-card__btn">Подробнее</a>
+          </li>
+
+          <li class="course-card">
+            <div class="course-card__media">
+              <span class="course-card__tag">Опытные</span>
+              <img class="course-card__img" src="img/course-sop.jpg"
+                   alt="Девушка катается на сапборде">
+            </div>
+            <div class="course-card__body">
+              <h3 class="course-card__title">Сап-борд на рассвете</h3>
+              <p class="course-card__info">25 сен / 6:30 / опытные участники</p>
+              <p class="course-card__price">2 800 ₽</p>
+            </div>
+            <a href="course.html" class="btn btn--accent course-card__btn">Подробнее</a>
+          </li>
+
+          <li class="course-card">
+            <div class="course-card__media">
+              <span class="course-card__tag">Опытные</span>
+              <img class="course-card__img" src="img/course-wind.jpg"
+                   alt="Виндсёрфингист на парусе">
+            </div>
+            <div class="course-card__body">
+              <h3 class="course-card__title">Виндсёрфинг-интенсив</h3>
+              <p class="course-card__info">25 сен / 9:30 / опытные участники</p>
+              <p class="course-card__price">4 800 ₽</p>
+            </div>
+            <a href="course.html" class="btn btn--accent course-card__btn">Подробнее</a>
+          </li>
+        </ul>
+
+       <div class="section__footer">
+          <a href="schedule.html" class="btn btn--accent">Выбрать дату в календаре</a>
+        </div>
+      </div>
+    </section>
+    </main>
+<footer class="footer">
+    <div class="container footer__layout">
+      <p class="footer__copy">© На своей волне, 2026</p>
+      <a href="instructors.html" class="footer__link footer__center">Наши инструкторы</a>
+
+      <address class="footer__contacts">
+        <a href="tel:+798067698708" class="footer__link">Контакты</a>
+        <a href="https://vk.com" class="footer__link">Соцсети</a>
+        <a href="#" class="footer__link">Адрес на пляже</a>
+      </address>
+    </div>
+  </footer>
+
+</body>
+</html>
