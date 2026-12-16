@@ -191,7 +191,7 @@ address {
 .hero {
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
-    url("img/hero-sunset.jpg");
+    url("../img/hero-sunset.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
