@@ -54,4 +54,4 @@ Google Fonts (библиотека шрифтов: fonts.google.com).
 
 Отчёт об использовании ИИ
 Отчёт должен находиться в корневой папке проекта и называться AI-REPORT.md.
-Относительная ссылка для итоговой работы: 
+Относительная ссылка для итоговой работы:  https://github.com/AskaBelenova/Web-design-5-semester-/blob/main/AI-REPORT.md
