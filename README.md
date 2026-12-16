@@ -7,8 +7,8 @@
 В проекте используются три HTML-файла. Главная страница знакомит пользователя со школой, каталог позволяет выбрать занятие, а страница записи содержит форму и экран подтверждения.
 
 Опубликованный сайт: https://askabelenova.github.io/Web-design-5-semester-/index.html
-Макет проекта в Figma: https://www.figma.com/design/YImdl7UWB0JCqc8H6mB0Cl/%D0%9D%D0%B0-%D1%81%D0%B2%D0%BE%D0%B5%D0%B9-%D0%B2%D0%BE%D0%BB%D0%BD%D0%B5---wireframes?node-id=0-1&t=wdbHTziBy9RwAW1S-0
-Отчёт об использовании ИИ: AI-REPORT.md 
+                                  Макет проекта в Figma: https://www.figma.com/design/YImdl7UWB0JCqc8H6mB0Cl/%D0%9D%D0%B0-%D1%81%D0%B2%D0%BE%D0%B5%D0%B9-%D0%B2%D0%BE%D0%BB%D0%BD%D0%B5---wireframes?node-id=0-1&t=wdbHTziBy9RwAW1S-0
+                         Отчёт об использовании ИИ: AI-REPORT.md 
 
 Главная - index.html - HTML5, CSS, Flexbox
 Каталог занятий и расписание - catalog.html - HTML5, CSS Grid, Flexbox
